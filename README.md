@@ -44,11 +44,10 @@ Me gusta afrontar nuevos retos, aprender tecnologías modernas y desarrollar sol
 
 ## 📚 Actualmente aprendiendo
 
-- Buenas prácticas de desarrollo
+- Mas buenas prácticas de desarrollo
 - Git y GitHub
-- Arquitectura de Software
+- Desarrollo de Apps
 - Desarrollo Full Stack
-- Metodologías Ágiles (Scrum)
 
 ---
 
@@ -79,17 +78,6 @@ Estas experiencias me han permitido fortalecer habilidades tanto técnicas como 
 - Aprendizaje continuo
 - Pensamiento analítico
 
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=github_dark&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=github_dark"/>
-
-</p>
 
 ---
 
