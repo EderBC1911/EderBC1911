@@ -85,11 +85,11 @@ Estas experiencias me han permitido fortalecer habilidades tanto técnicas como 
 
 Aquí encontrarás proyectos desarrollados durante mi formación universitaria, enfocados en fortalecer mis habilidades en desarrollo de software y metodologías ágiles.
 
--  **Sistema de Gestión para Barbería** (Sistema de gestion de turnos para barberias)
--  **Mercado TraDigital** (Red de comercio electrico que conecta pequeños productores con sus consumidores)
--  **Power Track** (Sistema de calculo energetico de viviendas)
--  **Medicform** (Sistema enfocado en ayudar en la eficiencia y rapides de los medicos al eleborar historias clinicas)
--  **Proyectos enfocados en los Objetivos de Desarrollo Sostenible (ODS)**
+- **Sistema de Gestión para Barbería** (Sistema de gestión de turnos para barberías)
+- **Mercado TraDigital** (Red de comercio electrónico que conecta pequeños productores con sus consumidores)
+- **Power Track** (Sistema de cálculo energético de viviendas)
+- **Medicform** (Sistema enfocado en mejorar la eficiencia y rapidez de los médicos al elaborar historias clínicas)
+- **Proyectos enfocados en los Objetivos de Desarrollo Sostenible (ODS)**
 
 ---
 
