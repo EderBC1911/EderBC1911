@@ -1,4 +1,4 @@
-# ¡Hola! 👋 Soy Eder Yessid Barrera Crismatt
+<h1 align="center">¡Hola! 👋 Soy Eder Yessid Barrera Crismatt</h1>
 
 <h3 align="center">💻 Junior Web Developer | 📊 Junior IT Project Manager | 🎓 Systems Engineering Student</h3>
 
@@ -27,7 +27,7 @@ Me considero una persona proactiva, analítica, adaptable y orientada a la resol
 ### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,wordpress" />
 </p>
 
 ### Backend
@@ -45,7 +45,7 @@ Me considero una persona proactiva, analítica, adaptable y orientada a la resol
 ### Herramientas de desarrollo
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 </p>
 
 ### Diseño multimedia
@@ -94,33 +94,34 @@ A lo largo de cinco años de formación universitaria he participado en proyecto
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Algunos%20proyectos&fontSize=27&fontColor=FFFFFF" width="100%" />
 
-Aquí encontrarás proyectos desarrollados durante mi formación universitaria, enfocados en el desarrollo de software, la resolución de problemáticas reales y la aplicación de metodologías ágiles.
+Aquí encontrarás algunos proyectos desarrollados durante mi formación universitaria, enfocados en el desarrollo de software, la resolución de problemáticas reales y la aplicación de metodologías ágiles.
 
-SIGELAB: Sistema web para la gestión y administración de laboratorios universitarios.
+- **SIGELAB (proyecto de grado):** Sistema web para la gestión y administración de laboratorios universitarios.
 
-Sistema de Gestión para Barbería: Sistema de gestión de turnos para barberías.
+- **Sistema de Gestión para Barbería:** Sistema de gestión de turnos para barberías.
 
-Mercado TraDigital: Red de comercio electrónico que conecta pequeños productores con sus consumidores.
+- **Mercado TraDigital:** Red de comercio electrónico que conecta pequeños productores con sus consumidores.
 
-Power Track: Sistema de cálculo energético de viviendas.
+- **Power Track:** Sistema de cálculo energético de viviendas.
 
-Medicform: Sistema enfocado en mejorar la eficiencia y rapidez de los médicos al elaborar historias clínicas.
+- **Medicform:** Sistema enfocado en mejorar la eficiencia y rapidez de los médicos al elaborar historias clínicas.
 
-Proyectos enfocados en los Objetivos de Desarrollo Sostenible (ODS).
+<h4 align="center"> Casi todos proyectos enfocados en ayudar en el cumplimiento de los Objetivos de Desarrollo Sostenible (ODS). </h4>
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Objetivo%20profesional&fontSize=27&fontColor=FFFFFF" width="100%" />
 
 Actualmente me encuentro en búsqueda de oportunidades laborales en dos áreas:
 
-💻 Desarrollador Junior
+💻 **Desarrollador Junior**
 
 Busco participar en proyectos de desarrollo de software donde pueda aplicar mis conocimientos en programación, desarrollo web y bases de datos, mientras continúo fortaleciendo mis habilidades técnicas.
 
-📊 Gerente de Proyectos Junior
+📊 **Gerente de Proyectos Junior**
 
 Busco oportunidades donde pueda aplicar mi experiencia académica en liderazgo, planificación, coordinación de equipos y metodologías ágiles, adquirida durante cinco años de participación en proyectos universitarios, complementándola con mi próxima formación en Gestión de Proyectos de TI.
 
-Mi objetivo es aportar valor a las organizaciones, asumir nuevos retos y continuar creciendo profesionalmente.
+**Mi objetivo es aportar valor a las organizaciones, asumir nuevos retos y continuar creciendo profesionalmente.**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Contacto&fontSize=27&fontColor=FFFFFF" width="100%" />
 
