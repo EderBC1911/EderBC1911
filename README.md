@@ -1,10 +1,14 @@
-<h1 align="center">¡Hola! 👋 Soy Eder Yessid Barrera Crismatt</h1>
+# ¡Hola! 👋 Soy Eder Yessid Barrera Crismatt
 
-<h3 align="center"> 💻 Junior Web Developer | 📊 Junior IT Project Manager | 🎓 Systems Engineering Student</h3>
+<h3 align="center">💻 Junior Web Developer | 📊 Junior IT Project Manager | 🎓 Systems Engineering Student</h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=5" width="100%" />
+</p>
 
 ---
 
-## 👨🏻‍💻 Sobre mí
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Sobre%20m%C3%AD&fontSize=27&fontColor=FFFFFF" width="100%" />
 
 Soy estudiante de **Ingeniería de Sistemas** de la **Universidad Simón Bolívar** (Barranquilla, Colombia).
 
@@ -18,51 +22,63 @@ Me considero una persona proactiva, analítica, adaptable y orientada a la resol
 
 ---
 
-## 🚀 Tecnologías y herramientas
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Tecnolog%C3%ADas%20y%20herramientas&fontSize=25&fontColor=FFFFFF" width="100%" />
 
 ### Frontend
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,bootstrap)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
+</p>
 
 ### Backend
 
-\<p> \<img src="[https://skillicons.dev/icons?i=php,java,python,nodejs,express](https://skillicons.dev/icons?i=php,java,python,nodejs,express)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,java,python,nodejs,express" />
+</p>
 
 ### Bases de datos
 
-\<p> \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
 ### Herramientas de desarrollo
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" /> \</p>
-
-### Inteligencia artificial
-
-\<p> \<img src="[https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge\&logo=openai\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white](https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge\&logo=perplexity\&logoColor=white)" /> \</p>
-
-Utilizo herramientas de inteligencia artificial para agilizar el aprendizaje de nuevas tecnologías, investigar soluciones, profundizar en temas técnicos y mejorar la productividad durante el desarrollo de proyectos.
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ### Diseño multimedia
 
 <p>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 </p>
 
-Cuento con conocimientos básicos en diseño multimedia utilizando Canva para la creación y edición de contenido visual. Además, cuento con una **certificación en Canva**, que respalda mis conocimientos en el uso de esta herramienta.
+Cuento con conocimientos básicos en diseño multimedia utilizando Canva para la creación y edición de contenido visual. Además, cuento con una **certificación en Canva**.
+
+### Inteligencia artificial
+
+<p>
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white" />
+</p>
+
+Utilizo herramientas de inteligencia artificial para agilizar el aprendizaje de nuevas tecnologías, investigar soluciones, profundizar en temas técnicos y mejorar la productividad durante el desarrollo de proyectos.
 
 ---
 
-## 📚 Actualmente aprendiendo
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Actualmente%20aprendiendo&fontSize=25&fontColor=FFFFFF" width="100%" />
 
 - Mejores prácticas de desarrollo de software.
 - Desarrollo Full Stack.
-- Desarrollo de aplicaciones android.
+- Desarrollo de aplicaciones.
 - Gestión y dirección de proyectos de TI.
 - Optimización de procesos mediante herramientas tecnológicas.
 
 ---
 
-## 💼 Experiencia académica y profesional
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Experiencia%20acad%C3%A9mica%20y%20profesional&fontSize=23&fontColor=FFFFFF" width="100%" />
 
 A lo largo de cinco años de formación universitaria he participado en proyectos tecnológicos, adquiriendo experiencia en:
 
@@ -74,72 +90,54 @@ A lo largo de cinco años de formación universitaria he participado en proyecto
 - 🌐 Diseño y desarrollo de aplicaciones web.
 - 🤝 Comunicación y colaboración con equipos de trabajo.
 - 📊 Organización y gestión de recursos tecnológicos.
-- 🔧 Mantenimiento básico de computadores y equipos informáticos.
+- 🔧 Mantenimiento básico de computadores y equipos informáticos
 
-### Experiencia profesional
-
-**Administrador de Laboratorios de Multimedia – Universidad Simón Bolívar**
-
-Prácticas profesionales culminadas, con experiencia en actividades relacionadas con la administración de laboratorios, gestión de recursos tecnológicos y mantenimiento básico de equipos informáticos.
-
----
-
-## 🌟 Habilidades
-
-- Liderazgo y coordinación de equipos.
-- Gestión y organización de proyectos.
-- Trabajo colaborativo.
-- Resolución de problemas.
-- Toma de decisiones.
-- Comunicación efectiva.
-- Pensamiento analítico.
-- Adaptabilidad.
-- Aprendizaje continuo.
-- Orientación a resultados.
-
----
-
-## 🚀 Algunos proyectos
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Algunos%20proyectos&fontSize=27&fontColor=FFFFFF" width="100%" />
 
 Aquí encontrarás proyectos desarrollados durante mi formación universitaria, enfocados en el desarrollo de software, la resolución de problemáticas reales y la aplicación de metodologías ágiles.
 
-- **SIGELAB:** Sistema web para la gestión y administración de laboratorios universitarios.
-- **Sistema de Gestión para Barbería:** Sistema de gestión de turnos para barberías.
-- **Mercado TraDigital:** Red de comercio electrónico que conecta pequeños productores con sus consumidores.
-- **Power Track:** Sistema de cálculo energético de viviendas.
-- **Medicform:** Sistema enfocado en mejorar la eficiencia y rapidez de los médicos al elaborar historias clínicas.
-- **Proyectos enfocados en los Objetivos de Desarrollo Sostenible (ODS).**
+SIGELAB: Sistema web para la gestión y administración de laboratorios universitarios.
 
----
+Sistema de Gestión para Barbería: Sistema de gestión de turnos para barberías.
 
-## 🎯 Objetivo profesional
+Mercado TraDigital: Red de comercio electrónico que conecta pequeños productores con sus consumidores.
+
+Power Track: Sistema de cálculo energético de viviendas.
+
+Medicform: Sistema enfocado en mejorar la eficiencia y rapidez de los médicos al elaborar historias clínicas.
+
+Proyectos enfocados en los Objetivos de Desarrollo Sostenible (ODS).
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Objetivo%20profesional&fontSize=27&fontColor=FFFFFF" width="100%" />
 
 Actualmente me encuentro en búsqueda de oportunidades laborales en dos áreas:
 
-**💻 Desarrollador Junior**
+💻 Desarrollador Junior
 
 Busco participar en proyectos de desarrollo de software donde pueda aplicar mis conocimientos en programación, desarrollo web y bases de datos, mientras continúo fortaleciendo mis habilidades técnicas.
 
-**📊 Gerente de Proyectos Junior**
+📊 Gerente de Proyectos Junior
 
-Busco oportunidades donde pueda aplicar mi experiencia académica en liderazgo, planificación, coordinación de equipos y metodologías ágiles, adquirida durante cinco años de participación en proyectos universitarios, complementándola con mi formación próxima en Gestión de Proyectos de TI.
+Busco oportunidades donde pueda aplicar mi experiencia académica en liderazgo, planificación, coordinación de equipos y metodologías ágiles, adquirida durante cinco años de participación en proyectos universitarios, complementándola con mi próxima formación en Gestión de Proyectos de TI.
 
 Mi objetivo es aportar valor a las organizaciones, asumir nuevos retos y continuar creciendo profesionalmente.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=65&section=header&text=Contacto&fontSize=27&fontColor=FFFFFF" width="100%" />
 
-## 📫 Contacto
+<p align="center">   📧 <strong>Correo:</strong><br/>   <a href="mailto:ederbarreracrismatt123@gmail.com">ederbarreracrismatt123@gmail.com</a> </p>
 
-📧 **Correo:** [ederbarreracrismatt123@gmail.com](mailto\:ederbarreracrismatt123@gmail.com)
+<p align="center">   💼 <strong>LinkedIn:</strong><br/>   <a href="https://www.linkedin.com/in/eder-crismatt-4993a61bb">Mi perfil de LinkedIn</a> </p>
 
-💼 **LinkedIn:** [https://www.linkedin.com/in/eder-crismatt-4993a61bb](https://www.linkedin.com/in/eder-crismatt-4993a61bb)
+<p align="center">
+  📍 Barranquilla, Colombia
+</p>
 
-📍 **Barranquilla, Colombia**
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:2563EB&height=3" width="100%" />
+</p>
 
----
+<h3 align="center">💬 "Cada proyecto es una oportunidad para aprender algo nuevo."</h3>
 
-\<div align="center">
-
-### 💬 "Cada proyecto es una oportunidad para aprender algo nuevo."
-
-\</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:2563EB&height=100&section=footer" width="100%" />
+</p>
