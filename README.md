@@ -10,7 +10,7 @@ Soy estudiante de **Ingeniería de Sistemas** de la **Universidad Simón Bolíva
 
 Actualmente me encuentro fortaleciendo mis conocimientos en desarrollo de software mediante proyectos académicos, donde he participado como **desarrollador**, **Scrum Master** y **líder de equipo**.
 
-Me gusta afrontar nuevos retos, aprender tecnologías modernas y desarrollar soluciones que aporten valor. Mi objetivo es seguir creciendo como **Desarrollador Junior** y adquirir experiencia profesional participando en proyectos reales.
+Me gusta afrontar nuevos retos, aprender tecnologías modernas y desarrollar soluciones que aporten valor. Mi objetivo es seguir creciendo como **Desarrollador** y adquirir experiencia profesional participando en proyectos reales.
 
 ---
 
